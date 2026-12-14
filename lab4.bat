@@ -11,7 +11,7 @@ git config --local user.name "%n%"
 git config --local user.email "%e%"
 
 git add .
-git commit -m "%m%"
+git commit --allow-empty -m "%m%"
 git push -u origin HEAD
 
 pause
